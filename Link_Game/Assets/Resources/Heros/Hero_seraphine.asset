@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8dbc7c885953604f90e0f92d86fcdbd, type: 3}
+  m_Name: Hero_seraphine
+  m_EditorClassIdentifier: LinkGame::LinkGame.HeroData
+  id: seraphine
+  displayName: "S\xE9raphine"
+  rarity: 3
+  element: 4
+  heroClass: 3
+  gender: 1
+  baseAttack: 24
+  baseHp: 360
+  baseElement: 14
+  critChance: 5
+  effectChance: 15
+  growthPerLevel: 0.08
+  attacks:
+  - {fileID: 11400000, guid: a3d26cb2cd6e64648b1c93ce5b71ce0d, type: 2}
+  - {fileID: 11400000, guid: 16ea5f533bdbd1046a3402ea178b8dfb, type: 2}
+  ultimate: {fileID: 11400000, guid: 5d7a7a1d520fef0448e4cb20fb09602e, type: 2}
+  boardSprite: {fileID: -287452285884702453, guid: 12d9935135e54124d86e8be1555a2a48, type: 3}
+  portrait: {fileID: 0}
+  summonable: 1
+  description: 

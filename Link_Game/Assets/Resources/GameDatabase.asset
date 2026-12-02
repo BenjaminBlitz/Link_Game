@@ -1,0 +1,106 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2fb3efce2b962e4299efd165a5fc895, type: 3}
+  m_Name: GameDatabase
+  m_EditorClassIdentifier: LinkGame::LinkGame.GameDatabase
+  heroes:
+  - {fileID: 11400000, guid: 2c45fe9b5a3f179488d820873c285583, type: 2}
+  - {fileID: 11400000, guid: 410912dd0a2acc840919b994b84b786b, type: 2}
+  - {fileID: 11400000, guid: 58d24a6c014ddc24f91413ba9685e538, type: 2}
+  - {fileID: 11400000, guid: f8e0b32b70c44b9469651f621a95e7ba, type: 2}
+  - {fileID: 11400000, guid: ad33e378446236246b93e958a1bff5f4, type: 2}
+  - {fileID: 11400000, guid: 529b69b848242014080987e833b778b6, type: 2}
+  - {fileID: 11400000, guid: 763a34dcc2cac91459e579b7d6e2487b, type: 2}
+  - {fileID: 11400000, guid: 5495fd47e1b6e7e43880b0dc3a1cc62a, type: 2}
+  - {fileID: 11400000, guid: cea8db43ca4e39d4c903e9e4d0e1867e, type: 2}
+  - {fileID: 11400000, guid: 4524f88c8beb9664f87a145a7ad8f5ff, type: 2}
+  - {fileID: 11400000, guid: 79b8ebbc4f25cd04ebfbcff48045160e, type: 2}
+  - {fileID: 11400000, guid: b7acd6f9a34d1ee488eadd846062af20, type: 2}
+  - {fileID: 11400000, guid: 5b26acf930887414ab27301d028115d2, type: 2}
+  - {fileID: 11400000, guid: c3ac3400bbe91fa498c1154083374e39, type: 2}
+  - {fileID: 11400000, guid: a6ce5c180bdb7814d8bac7d9657482e8, type: 2}
+  enemies:
+  - {fileID: 11400000, guid: 24793d4dc62de7c4295e6ceda55bac3b, type: 2}
+  - {fileID: 11400000, guid: cc68ce9c27c59eb40950bf6accd77863, type: 2}
+  - {fileID: 11400000, guid: 205b014e144faa14688a8a2cbda8378c, type: 2}
+  - {fileID: 11400000, guid: c3726567ff97c8642ae13e364ff85ed4, type: 2}
+  - {fileID: 11400000, guid: 20f30807d94d23043b052883222b02b8, type: 2}
+  - {fileID: 11400000, guid: b597e8b4973421240ba3a953240a3cf6, type: 2}
+  - {fileID: 11400000, guid: 7e747a245b7dd5f4aa1c8da9acaf725b, type: 2}
+  - {fileID: 11400000, guid: a7162302e05fa9f459eb0dcf1b508fe7, type: 2}
+  - {fileID: 11400000, guid: 81b5f0f61cde64d438c00fbbda0ccab1, type: 2}
+  - {fileID: 11400000, guid: a7bd045b56a12c345aa43b0767e752a2, type: 2}
+  - {fileID: 11400000, guid: d4401f024167ba2428c23990096d0344, type: 2}
+  - {fileID: 11400000, guid: 063575a31f240364c8fa1aa7fc5165d9, type: 2}
+  - {fileID: 11400000, guid: d75d531646bc7a44b9733d6263702e65, type: 2}
+  maps:
+  - {fileID: 11400000, guid: d71dcb5e940e3ee4488ae13af3efbd3c, type: 2}
+  - {fileID: 11400000, guid: 148bc8282376f8b4caa9675daf80060f, type: 2}
+  - {fileID: 11400000, guid: 7d527a1b7bacfc04e83a5cbe8e60d78b, type: 2}
+  - {fileID: 11400000, guid: 56ae788b8f0e771469639440ee3d2b12, type: 2}
+  - {fileID: 11400000, guid: dbb03d59284ed0643b812c02e77c77fd, type: 2}
+  - {fileID: 11400000, guid: a1db96ce85442e443bf74615a734b8f9, type: 2}
+  - {fileID: 11400000, guid: e5502d3ce99550d498ea9514fc243af3, type: 2}
+  campaign:
+  - displayName: "Chapitre 1 \u2014 Les Cavernes"
+    stages:
+    - {fileID: 11400000, guid: 2b98ee7f0dc3fa74b824c5ac410b37a0, type: 2}
+    - {fileID: 11400000, guid: d4b7703fd21e1544ebdf650b48105678, type: 2}
+    - {fileID: 11400000, guid: a2d73a6405e2ffd449fe34348541e12e, type: 2}
+    - {fileID: 11400000, guid: 253a05f26ffdc2a4fb42198ff8bc8ace, type: 2}
+    - {fileID: 11400000, guid: c215b4e90e28aac4ebc0710a4093047e, type: 2}
+  - displayName: "Chapitre 2 \u2014 La For\xEAt maudite"
+    stages:
+    - {fileID: 11400000, guid: b1d99bc47c2a09c439e6a833b1478cb0, type: 2}
+    - {fileID: 11400000, guid: 76092b59a18aaee4086dc764617c8715, type: 2}
+    - {fileID: 11400000, guid: 576c4ddf63c61454c97e21e8685cd9a7, type: 2}
+    - {fileID: 11400000, guid: 203d17b4df9cb35479f084e25785f864, type: 2}
+    - {fileID: 11400000, guid: 5f1bb1bfd7daf6d48970d252d4fcda5c, type: 2}
+  dungeons:
+  - {fileID: 11400000, guid: a24a6d292213bc44bb00e822060a10bd, type: 2}
+  - {fileID: 11400000, guid: 229d7ce1f4967fc49900681ae216944a, type: 2}
+  - {fileID: 11400000, guid: c359a5b2041ea2042a9b745ca29803a4, type: 2}
+  - {fileID: 11400000, guid: 674d436ac4b585044a2d5fa91dfd3afe, type: 2}
+  - {fileID: 11400000, guid: e270a9979a832bd4185b252dd9656daa, type: 2}
+  - {fileID: 11400000, guid: 76bc6065cb76a3a419eb3a7aa4af45df, type: 2}
+  - {fileID: 11400000, guid: b09ed8a289501d946a31d2f21680459b, type: 2}
+  - {fileID: 11400000, guid: 9b232887f2d33054187a72a82dbe49b6, type: 2}
+  gacha:
+    commonRate: 60
+    rareRate: 28
+    epicRate: 10
+    legendaryRate: 2
+  banners:
+  - {fileID: 11400000, guid: 1aeb924ffba60ec45bcbbf28fc902d4f, type: 2}
+  - {fileID: 11400000, guid: 175571cf36cedfa40b90f735bb073f46, type: 2}
+  - {fileID: 11400000, guid: 80bb38a9ad2cd134fbfe511fb460e6ce, type: 2}
+  - {fileID: 11400000, guid: 2b3e883555c98fb43a5922e45301c54f, type: 2}
+  - {fileID: 11400000, guid: 3247a3f2778eb554fbebdd51ee9d1c93, type: 2}
+  - {fileID: 11400000, guid: 544e2974d025616478b3a75d7c4dce17, type: 2}
+  start:
+    gold: 2000
+    gems: 1500
+    heroes:
+    - {fileID: 11400000, guid: 2c45fe9b5a3f179488d820873c285583, type: 2}
+    - {fileID: 11400000, guid: 410912dd0a2acc840919b994b84b786b, type: 2}
+    - {fileID: 11400000, guid: 58d24a6c014ddc24f91413ba9685e538, type: 2}
+    - {fileID: 11400000, guid: f8e0b32b70c44b9469651f621a95e7ba, type: 2}
+    - {fileID: 11400000, guid: ad33e378446236246b93e958a1bff5f4, type: 2}
+    materials:
+    - type: 0
+      amount: 10
+  arenaWinReward:
+    gold: 300
+    gems: 20
+    materials: []
+  arenaWinPoints: 20
+  arenaLossPoints: 15

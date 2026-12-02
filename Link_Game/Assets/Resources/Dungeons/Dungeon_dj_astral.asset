@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c72175ef53390a141b34b1779db21f07, type: 3}
+  m_Name: Dungeon_dj_astral
+  m_EditorClassIdentifier: LinkGame::LinkGame.DungeonData
+  id: dj_astral
+  displayName: Sanctuaire astral
+  description: "Le donjon le plus dur. Essence astrale : transcende tes h\xE9ros (\xE9toiles violettes)."
+  theme: 4
+  rewardMaterial: 7
+  materialPerTier: 2
+  goldPerTier: 400
+  tiers: 5
+  baseEnemyLevel: 18
+  enemyLevelPerTier: 7
+  waves: 4
+  enemiesPerWave: 4
+  enemyPool:
+  - {fileID: 11400000, guid: c3726567ff97c8642ae13e364ff85ed4, type: 2}
+  - {fileID: 11400000, guid: a7162302e05fa9f459eb0dcf1b508fe7, type: 2}
+  - {fileID: 11400000, guid: 7e747a245b7dd5f4aa1c8da9acaf725b, type: 2}
+  - {fileID: 11400000, guid: b597e8b4973421240ba3a953240a3cf6, type: 2}
+  - {fileID: 11400000, guid: 20f30807d94d23043b052883222b02b8, type: 2}
+  boss: {fileID: 11400000, guid: d4401f024167ba2428c23990096d0344, type: 2}
+  giantBoss: 1

@@ -10,14 +10,13 @@ namespace LinkGame.EditorTools
     /// <summary>
     /// « Link Game > Créateur de héros » : créer un héros en remplissant un formulaire
     /// (sprite, nom, rareté, élément, classe, stats, compétences, ultime) puis « Créer le héros ».
-    /// Le héros est enregistré dans Assets/GameData/Heroes et ajouté à la base de données du jeu
+    /// Le héros est enregistré dans Assets/Resources/Heros (attaques : Attacks, ultimes : Ultimates) et ajouté à la base de données du jeu
     /// (il apparaît dans la Collection et, s'il est invocable, dans l'Invocation).
     /// La colonne de gauche liste les héros existants : clic = modifier, « Dupliquer » = repartir d'un héros.
     /// </summary>
     public class HeroCreatorWindow : EditorWindow
     {
-        const string DatabasePath = "Assets/Resources/GameDatabase.asset";
-        const string DataRoot = "Assets/GameData";
+        const string DatabasePath = LinkGameMenu.DatabasePath;
 
         // ------------------------------------------------------------------ modèles de compétences
 
@@ -90,11 +89,8 @@ namespace LinkGame.EditorTools
 
         void OnGUI()
         {
-            if (db == null)
-            {
-                db = AssetDatabase.LoadAssetAtPath<GameDatabase>(DatabasePath);
-                if (db == null) { DrawNoDatabase(); return; }
-            }
+            if (db == null) db = AssetDatabase.LoadAssetAtPath<GameDatabase>(DatabasePath);
+            if (db == null || db.heroes.Count == 0) { DrawNoDatabase(); return; } // base absente ou pas encore migrée
 
             EditorGUILayout.BeginHorizontal();
             DrawHeroList();
@@ -113,10 +109,10 @@ namespace LinkGame.EditorTools
             EditorGUILayout.HelpBox(
                 "Le jeu utilise encore son contenu par défaut, construit par le code.\n" +
                 "Pour ajouter des héros, il faut d'abord enregistrer ce contenu en assets modifiables " +
-                "(Assets/GameData + Assets/Resources/GameDatabase.asset). À faire une seule fois.", MessageType.Info);
-            if (GUILayout.Button("Générer les données du jeu", GUILayout.Height(36)))
+                "(dossiers de Assets/Resources + GameDatabase.asset). À faire une seule fois.", MessageType.Info);
+            if (GUILayout.Button("Migrer les données du jeu", GUILayout.Height(36)))
             {
-                LinkGameMenu.ExportDefaultContent();
+                LinkGameMenu.Migrate(askConfirmation: true);
                 db = AssetDatabase.LoadAssetAtPath<GameDatabase>(DatabasePath);
             }
         }
@@ -424,9 +420,9 @@ namespace LinkGame.EditorTools
 
         void CreateHero()
         {
-            Ensure($"{DataRoot}/Heroes");
-            Ensure($"{DataRoot}/Attacks");
-            Ensure($"{DataRoot}/Ultimates");
+            Ensure(LinkGameMenu.HeroesDir);
+            Ensure(LinkGameMenu.AttacksDir);
+            Ensure(LinkGameMenu.UltimatesDir);
 
             var hero = CreateInstance<HeroData>();
             hero.name = "Hero_" + id;
@@ -446,13 +442,13 @@ namespace LinkGame.EditorTools
                 if (!AssetDatabase.Contains(a))
                 {
                     a.name = $"Atk_{id}_{++n}";
-                    AssetDatabase.CreateAsset(a, Unique($"{DataRoot}/Attacks/{a.name}.asset"));
+                    AssetDatabase.CreateAsset(a, Unique($"{LinkGameMenu.AttacksDir}/{a.name}.asset"));
                 }
                 hero.attacks.Add(a);
             }
 
             hero.ultimate = newUltimate ? CreateUltimate() : ultimate;
-            AssetDatabase.CreateAsset(hero, Unique($"{DataRoot}/Heroes/{hero.name}.asset"));
+            AssetDatabase.CreateAsset(hero, Unique($"{LinkGameMenu.HeroesDir}/{hero.name}.asset"));
 
             Undo.RecordObject(db, "Ajouter un héros");
             db.heroes.Add(hero);
@@ -498,14 +494,14 @@ namespace LinkGame.EditorTools
             }
             fx.name = $"Ult_{id}_Effet";
             fx.displayName = ultName;
-            AssetDatabase.CreateAsset(fx, Unique($"{DataRoot}/Ultimates/{fx.name}.asset"));
+            AssetDatabase.CreateAsset(fx, Unique($"{LinkGameMenu.UltimatesDir}/{fx.name}.asset"));
 
             var u = CreateInstance<UltimateData>();
             u.name = $"Ult_{id}";
             u.displayName = ultName;
             u.description = UltimateDescription();
             u.effects.Add(fx);
-            AssetDatabase.CreateAsset(u, Unique($"{DataRoot}/Ultimates/{u.name}.asset"));
+            AssetDatabase.CreateAsset(u, Unique($"{LinkGameMenu.UltimatesDir}/{u.name}.asset"));
             return u;
         }
 

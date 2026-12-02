@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8dbc7c885953604f90e0f92d86fcdbd, type: 3}
+  m_Name: Hero_sylve
+  m_EditorClassIdentifier: LinkGame::LinkGame.HeroData
+  id: sylve
+  displayName: Sylve
+  rarity: 0
+  element: 2
+  heroClass: 2
+  gender: 1
+  baseAttack: 30
+  baseHp: 230
+  baseElement: 18
+  critChance: 20
+  effectChance: 20
+  growthPerLevel: 0.08
+  attacks:
+  - {fileID: 11400000, guid: b4a8691d3c2e75c418552d357e2bde28, type: 2}
+  ultimate: {fileID: 11400000, guid: 00b0c87fc157e0d48a2cc0d58e1dae30, type: 2}
+  boardSprite: {fileID: 5524089288207099101, guid: 998169d398aeff848a00eecb9220800e, type: 3}
+  portrait: {fileID: 0}
+  summonable: 1
+  description: 

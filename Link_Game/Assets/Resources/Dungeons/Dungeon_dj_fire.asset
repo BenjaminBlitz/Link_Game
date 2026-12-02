@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c72175ef53390a141b34b1779db21f07, type: 3}
+  m_Name: Dungeon_dj_fire
+  m_EditorClassIdentifier: LinkGame::LinkGame.DungeonData
+  id: dj_fire
+  displayName: Forge ardente
+  description: "Cristaux de feu (\xE9veil des h\xE9ros Feu)."
+  theme: 0
+  rewardMaterial: 1
+  materialPerTier: 3
+  goldPerTier: 150
+  tiers: 5
+  baseEnemyLevel: 2
+  enemyLevelPerTier: 4
+  waves: 4
+  enemiesPerWave: 3
+  enemyPool:
+  - {fileID: 11400000, guid: 205b014e144faa14688a8a2cbda8378c, type: 2}
+  - {fileID: 11400000, guid: b597e8b4973421240ba3a953240a3cf6, type: 2}
+  boss: {fileID: 11400000, guid: d4401f024167ba2428c23990096d0344, type: 2}
+  giantBoss: 1

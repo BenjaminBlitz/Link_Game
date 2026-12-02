@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f86dc97911b1a14db2e6e368286932f, type: 3}
+  m_Name: Enemy_specter
+  m_EditorClassIdentifier: LinkGame::LinkGame.EnemyData
+  id: specter
+  displayName: Spectre
+  element: 4
+  baseHp: 170
+  baseAttack: 30
+  attackEvery: 2
+  isBoss: 0
+  attackAllHeroes: 1
+  sprite: {fileID: 2763616464702334134, guid: 8e8853ffb73947c44b3cb9382bc14511, type: 3}

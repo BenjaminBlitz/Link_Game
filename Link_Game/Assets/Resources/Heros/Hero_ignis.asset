@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8dbc7c885953604f90e0f92d86fcdbd, type: 3}
+  m_Name: Hero_ignis
+  m_EditorClassIdentifier: LinkGame::LinkGame.HeroData
+  id: ignis
+  displayName: Ignis
+  rarity: 3
+  element: 0
+  heroClass: 1
+  gender: 0
+  baseAttack: 36
+  baseHp: 300
+  baseElement: 29
+  critChance: 10
+  effectChance: 25
+  growthPerLevel: 0.08
+  attacks:
+  - {fileID: 11400000, guid: 321cb4aaabea76744a2c5832f6758107, type: 2}
+  ultimate: {fileID: 11400000, guid: d2bd5f6619515f74b91b6fb3790d5ad7, type: 2}
+  boardSprite: {fileID: 5856940971511914800, guid: 7812c027165769b4e9daa94cb4485211, type: 3}
+  portrait: {fileID: 0}
+  summonable: 1
+  description: 

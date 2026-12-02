@@ -45,10 +45,16 @@ namespace LinkGame
             ConfigurePlatform();
             EnsureEventSystem();
 
+            // Une seule lecture de Resources : la base, qui charge tous les héros / attaques / niveaux via ses références.
             db = database != null ? database : Resources.Load<GameDatabase>(GameDatabase.ResourcePath);
-            if (db == null) db = DefaultContent.CreateDatabase();
+            if (db == null || db.heroes.Count == 0)
+            {
+                // Base absente ou vide (pas encore migrée) : contenu par défaut en mémoire, le jeu reste jouable.
+                if (db != null) Debug.LogWarning("[Link Game] GameDatabase vide : contenu par défaut utilisé. Menu « Link Game > Migrer le contenu en assets ».");
+                db = DefaultContent.CreateDatabase();
+            }
             db.BuildIndex();
-            SpriteLibrary.ApplyTo(db); // sprites des personnages (Resources/SpriteLibrary)
+            SpriteLibrary.ApplyTo(db); // complète seulement les sprites manquants (rien à charger si tout est déjà assigné)
 
             save = new SaveManager();
             save.Load(db);

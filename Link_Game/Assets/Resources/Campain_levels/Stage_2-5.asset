@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52c6e9b868818214aa6132458d3657a7, type: 3}
+  m_Name: Stage_2-5
+  m_EditorClassIdentifier: LinkGame::LinkGame.StageData
+  id: 2-5
+  displayName: "2-5  Le tr\xF4ne de la Liche"
+  map: {fileID: 11400000, guid: 148bc8282376f8b4caa9675daf80060f, type: 2}
+  waves:
+  - enemies:
+    - enemy: {fileID: 11400000, guid: c3726567ff97c8642ae13e364ff85ed4, type: 2}
+      level: 19
+      giant: 0
+    - enemy: {fileID: 11400000, guid: a7162302e05fa9f459eb0dcf1b508fe7, type: 2}
+      level: 19
+      giant: 0
+  - enemies:
+    - enemy: {fileID: 11400000, guid: a7162302e05fa9f459eb0dcf1b508fe7, type: 2}
+      level: 20
+      giant: 0
+    - enemy: {fileID: 11400000, guid: c3726567ff97c8642ae13e364ff85ed4, type: 2}
+      level: 20
+      giant: 0
+    - enemy: {fileID: 11400000, guid: a7162302e05fa9f459eb0dcf1b508fe7, type: 2}
+      level: 20
+      giant: 0
+  - enemies:
+    - enemy: {fileID: 11400000, guid: c3726567ff97c8642ae13e364ff85ed4, type: 2}
+      level: 21
+      giant: 0
+    - enemy: {fileID: 11400000, guid: a7162302e05fa9f459eb0dcf1b508fe7, type: 2}
+      level: 21
+      giant: 0
+    - enemy: {fileID: 11400000, guid: c3726567ff97c8642ae13e364ff85ed4, type: 2}
+      level: 21
+      giant: 0
+  - enemies:
+    - enemy: {fileID: 11400000, guid: a7bd045b56a12c345aa43b0767e752a2, type: 2}
+      level: 21
+      giant: 1
+    - enemy: {fileID: 11400000, guid: c3726567ff97c8642ae13e364ff85ed4, type: 2}
+      level: 21
+      giant: 0
+    - enemy: {fileID: 11400000, guid: a7162302e05fa9f459eb0dcf1b508fe7, type: 2}
+      level: 21
+      giant: 0
+  dialogueBefore: {fileID: 0}
+  dialogueAfter: {fileID: 0}
+  reward:
+    gold: 740
+    gems: 0
+    materials:
+    - type: 0
+      amount: 5
+  firstClearReward:
+    gold: 0
+    gems: 150
+    materials: []

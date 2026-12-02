@@ -1,4 +1,4 @@
-using System.Text;
+﻿using System.Text;
 using UnityEditor;
 using UnityEngine;
 
@@ -179,7 +179,7 @@ namespace LinkGame.EditorTools
 
         void SaveAs()
         {
-            string path = EditorUtility.SaveFilePanelInProject("Enregistrer la carte", "Map_" + mapName.Replace(' ', '_'), "asset", "Choisis où enregistrer la carte", "Assets/GameData/Maps");
+            string path = EditorUtility.SaveFilePanelInProject("Enregistrer la carte", "Map_" + mapName.Replace(' ', '_'), "asset", "Choisis où enregistrer la carte", LinkGameMenu.MapsDir);
             if (string.IsNullOrEmpty(path)) return;
             var m = CreateInstance<MapData>();
             AssetDatabase.CreateAsset(m, path);

@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8dbc7c885953604f90e0f92d86fcdbd, type: 3}
+  m_Name: Hero_iris
+  m_EditorClassIdentifier: LinkGame::LinkGame.HeroData
+  id: iris
+  displayName: Iris
+  rarity: 1
+  element: 2
+  heroClass: 3
+  gender: 1
+  baseAttack: 18
+  baseHp: 290
+  baseElement: 11
+  critChance: 5
+  effectChance: 15
+  growthPerLevel: 0.08
+  attacks:
+  - {fileID: 11400000, guid: a3d26cb2cd6e64648b1c93ce5b71ce0d, type: 2}
+  - {fileID: 11400000, guid: d10eaab51fb30c44686fba7cbf4ad99f, type: 2}
+  ultimate: {fileID: 11400000, guid: 7597db80063088447ae5d5e6b472999f, type: 2}
+  boardSprite: {fileID: -8961340263276377777, guid: d85ca62993d23d146a0b428fb5773dcc, type: 3}
+  portrait: {fileID: 0}
+  summonable: 1
+  description: 

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f616b646134821545b3c9f2a40406f74, type: 3}
+  m_Name: Atk_Arrows
+  m_EditorClassIdentifier: LinkGame::LinkGame.RangeTrailAttack
+  displayName: "Vol\xE9e de fl\xE8ches"
+  description: "Port\xE9e de 2 cases gard\xE9e pendant la marche : une fl\xE8che par case o\xF9 l'ennemi est \xE0 port\xE9e."
+  radius: 2
+  countStartCell: 0
+  damagePerArrow: 0.45

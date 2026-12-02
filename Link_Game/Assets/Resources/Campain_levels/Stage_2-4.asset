@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52c6e9b868818214aa6132458d3657a7, type: 3}
+  m_Name: Stage_2-4
+  m_EditorClassIdentifier: LinkGame::LinkGame.StageData
+  id: 2-4
+  displayName: 2-4  Sentiers perdus
+  map: {fileID: 0}
+  waves:
+  - enemies:
+    - enemy: {fileID: 11400000, guid: 7e747a245b7dd5f4aa1c8da9acaf725b, type: 2}
+      level: 17
+      giant: 0
+    - enemy: {fileID: 11400000, guid: a7162302e05fa9f459eb0dcf1b508fe7, type: 2}
+      level: 17
+      giant: 0
+  - enemies:
+    - enemy: {fileID: 11400000, guid: a7162302e05fa9f459eb0dcf1b508fe7, type: 2}
+      level: 18
+      giant: 0
+    - enemy: {fileID: 11400000, guid: 205b014e144faa14688a8a2cbda8378c, type: 2}
+      level: 18
+      giant: 0
+    - enemy: {fileID: 11400000, guid: 7e747a245b7dd5f4aa1c8da9acaf725b, type: 2}
+      level: 18
+      giant: 0
+  - enemies:
+    - enemy: {fileID: 11400000, guid: 205b014e144faa14688a8a2cbda8378c, type: 2}
+      level: 19
+      giant: 0
+    - enemy: {fileID: 11400000, guid: 7e747a245b7dd5f4aa1c8da9acaf725b, type: 2}
+      level: 19
+      giant: 0
+    - enemy: {fileID: 11400000, guid: a7162302e05fa9f459eb0dcf1b508fe7, type: 2}
+      level: 19
+      giant: 0
+  dialogueBefore: {fileID: 0}
+  dialogueAfter: {fileID: 0}
+  reward:
+    gold: 680
+    gems: 0
+    materials:
+    - type: 0
+      amount: 4
+  firstClearReward:
+    gold: 0
+    gems: 50
+    materials: []

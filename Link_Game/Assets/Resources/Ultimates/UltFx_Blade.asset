@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4b10873631e96234e85501ca2664383a, type: 3}
+  m_Name: UltFx_Blade
+  m_EditorClassIdentifier: LinkGame::LinkGame.TargetAttack
+  displayName: UltFx_Blade
+  description: 
+  priority: 0
+  targets: 1
+  strikes: 1
+  damageMultiplier: 3
+  projectile: 0
+  playerChoosesTarget: 1

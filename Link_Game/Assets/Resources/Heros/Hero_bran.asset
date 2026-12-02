@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8dbc7c885953604f90e0f92d86fcdbd, type: 3}
+  m_Name: Hero_bran
+  m_EditorClassIdentifier: LinkGame::LinkGame.HeroData
+  id: bran
+  displayName: Bran
+  rarity: 0
+  element: 0
+  heroClass: 0
+  gender: 0
+  baseAttack: 32
+  baseHp: 300
+  baseElement: 19
+  critChance: 12
+  effectChance: 20
+  growthPerLevel: 0.08
+  attacks:
+  - {fileID: 11400000, guid: 307bea7e21f3ece4c915c1dc96746c51, type: 2}
+  ultimate: {fileID: 11400000, guid: 93d4f70b57c9a464095a8c8fa4eed3a9, type: 2}
+  boardSprite: {fileID: -6074084168054143539, guid: 442ad7904efa09241a6ff145f9858e48, type: 3}
+  portrait: {fileID: 0}
+  summonable: 1
+  description: 

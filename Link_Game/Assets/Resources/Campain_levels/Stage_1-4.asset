@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52c6e9b868818214aa6132458d3657a7, type: 3}
+  m_Name: Stage_1-4
+  m_EditorClassIdentifier: LinkGame::LinkGame.StageData
+  id: 1-4
+  displayName: "1-4  Le fer \xE0 cheval"
+  map: {fileID: 11400000, guid: 7d527a1b7bacfc04e83a5cbe8e60d78b, type: 2}
+  waves:
+  - enemies:
+    - enemy: {fileID: 11400000, guid: 205b014e144faa14688a8a2cbda8378c, type: 2}
+      level: 7
+      giant: 0
+    - enemy: {fileID: 11400000, guid: b597e8b4973421240ba3a953240a3cf6, type: 2}
+      level: 7
+      giant: 0
+  - enemies:
+    - enemy: {fileID: 11400000, guid: b597e8b4973421240ba3a953240a3cf6, type: 2}
+      level: 8
+      giant: 0
+    - enemy: {fileID: 11400000, guid: 20f30807d94d23043b052883222b02b8, type: 2}
+      level: 8
+      giant: 0
+    - enemy: {fileID: 11400000, guid: 205b014e144faa14688a8a2cbda8378c, type: 2}
+      level: 8
+      giant: 0
+  - enemies:
+    - enemy: {fileID: 11400000, guid: 20f30807d94d23043b052883222b02b8, type: 2}
+      level: 9
+      giant: 0
+    - enemy: {fileID: 11400000, guid: 205b014e144faa14688a8a2cbda8378c, type: 2}
+      level: 9
+      giant: 0
+    - enemy: {fileID: 11400000, guid: b597e8b4973421240ba3a953240a3cf6, type: 2}
+      level: 9
+      giant: 0
+  dialogueBefore: {fileID: 0}
+  dialogueAfter: {fileID: 0}
+  reward:
+    gold: 380
+    gems: 0
+    materials:
+    - type: 0
+      amount: 3
+  firstClearReward:
+    gold: 0
+    gems: 50
+    materials: []

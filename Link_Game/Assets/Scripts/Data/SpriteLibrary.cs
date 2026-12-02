@@ -63,8 +63,16 @@ namespace LinkGame
         /// <summary>Donne un sprite aux héros et ennemis qui n'en ont pas.</summary>
         public static void ApplyTo(GameDatabase db)
         {
+            if (db == null) return;
+            // Optimisation mobile : la bibliothèque référence TOUTES les planches de personnages (beaucoup de textures).
+            // On ne la charge que si un héros / ennemi n'a pas de sprite (après migration, ils en ont tous).
+            bool missing = false;
+            foreach (var h in db.heroes) if (h != null && h.boardSprite == null) { missing = true; break; }
+            if (!missing) foreach (var e in db.enemies) if (e != null && e.sprite == null) { missing = true; break; }
+            if (!missing) return;
+
             var lib = Resources.Load<SpriteLibrary>(ResourcePath);
-            if (lib == null || db == null) return;
+            if (lib == null) return;
             foreach (var h in db.heroes)
             {
                 if (h == null || h.boardSprite != null) continue;
@@ -73,6 +81,13 @@ namespace LinkGame
             }
             foreach (var e in db.enemies)
                 if (e != null && e.sprite == null) e.sprite = lib.Get("enemy/" + e.Id);
+
+            if (Application.isPlaying)
+            {
+                // Libère la bibliothèque et les planches non utilisées (mémoire mobile).
+                Resources.UnloadAsset(lib);
+                Resources.UnloadUnusedAssets();
+            }
         }
     }
 }

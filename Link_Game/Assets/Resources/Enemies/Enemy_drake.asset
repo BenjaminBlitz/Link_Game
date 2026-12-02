@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f86dc97911b1a14db2e6e368286932f, type: 3}
+  m_Name: Enemy_drake
+  m_EditorClassIdentifier: LinkGame::LinkGame.EnemyData
+  id: drake
+  displayName: Dragonnet
+  element: 0
+  baseHp: 1000
+  baseAttack: 140
+  attackEvery: 3
+  isBoss: 1
+  attackAllHeroes: 1
+  sprite: {fileID: 1921967166, guid: c4c0baad98615644aa3ceee4f8459545, type: 3}

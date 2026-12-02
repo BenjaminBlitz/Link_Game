@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3bad20db603b0264e90b6c4a280befae, type: 3}
+  m_Name: Banner_el_wind
+  m_EditorClassIdentifier: LinkGame::LinkGame.SummonBanner
+  id: el_wind
+  displayName: Invocation de vent
+  description: "Uniquement des h\xE9ros Vent."
+  kind: 2
+  theme: 2
+  elementOnly: 1
+  elements: 02000000i
+  rateUp: []
+  rateUpShare: 0.5
+  customRates: 0
+  commonRate: 60
+  rareRate: 28
+  epicRate: 10
+  legendaryRate: 2
+  gemSingle: 100
+  gemMulti: 1000
+  acceptsTickets: 0
+  acceptsMaterial: 0
+  material: 9
+  materialSingle: 1
+  materialMulti: 10
+  multiCount: 10
+  multiBonus: 1
+  pity: 60
+  multiGuaranteesRare: 1
+  startDate: 
+  endDate: 

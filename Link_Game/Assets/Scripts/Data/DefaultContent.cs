@@ -5,8 +5,9 @@ namespace LinkGame
 {
     /// <summary>
     /// Contenu de départ (héros, ennemis, attaques, cartes, campagne, donjons), construit en mémoire.
-    /// Utilisé si aucune base de données n'existe dans Resources, et par le menu
-    /// « Link Game > Générer les données par défaut » qui l'enregistre en assets modifiables.
+    /// Sert de source à la migration « Link Game > Migrer le contenu en assets » (un asset par objet dans les
+    /// dossiers de Resources + GameDatabase), et de secours si la GameDatabase est absente ou vide.
+    /// Une fois migré, le jeu utilise les ASSETS : modifier ce fichier ne change plus le jeu (sauf nouvelle migration).
     /// </summary>
     public static class DefaultContent
     {

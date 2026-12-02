@@ -1,62 +1,121 @@
+using System.Collections.Generic;
 using System.IO;
 using UnityEditor;
 using UnityEngine;
 
 namespace LinkGame.EditorTools
 {
-    /// <summary>Menus d'outils : export des données par défaut en assets, validation des cartes, sauvegarde.</summary>
+    /// <summary>Menus d'outils : migration des données en assets, validation des cartes, sauvegarde.</summary>
     public static class LinkGameMenu
     {
-        const string DataRoot = "Assets/GameData";
-        const string ResourcesDir = "Assets/Resources";
+        // ------------------------------------------------------------------ dossiers des données du jeu
+        // Un dossier par type d'objet. Seule la GameDatabase est chargée au lancement (Resources.Load) :
+        // tout le reste est chargé via ses références, jamais par Resources.LoadAll.
+        public const string ResourcesDir = "Assets/Resources";
+        public const string DatabasePath = ResourcesDir + "/GameDatabase.asset";
+        public const string AttacksDir = ResourcesDir + "/Attacks";
+        public const string UltimatesDir = ResourcesDir + "/Ultimates";
+        public const string HeroesDir = ResourcesDir + "/Heros";
+        public const string EnemiesDir = ResourcesDir + "/Enemies";
+        public const string MapsDir = ResourcesDir + "/Layouts";
+        public const string StagesDir = ResourcesDir + "/Campain_levels";
+        public const string DialoguesDir = ResourcesDir + "/Dialogues";
+        public const string DungeonsDir = ResourcesDir + "/Dungeons";
+        public const string SummonsDir = ResourcesDir + "/Summons";
 
         /// <summary>
-        /// Enregistre le contenu par défaut en ScriptableObjects modifiables (héros, ennemis, attaques, cartes,
-        /// niveaux, donjons) + Assets/Resources/GameDatabase.asset, chargé automatiquement au lancement.
+        /// Migration : enregistre tout le contenu du jeu (DefaultContent) en ScriptableObjects modifiables,
+        /// chacun dans son dossier de Resources, puis remplit Assets/Resources/GameDatabase.asset avec ces assets.
+        /// La GameDatabase existante est mise à jour EN PLACE (même GUID : les références de scène restent valides).
+        /// Les sprites des personnages sont « cuits » dans les assets : plus de recherche de sprite au lancement.
         /// </summary>
-        [MenuItem("Link Game/Générer les données par défaut", priority = 20)]
-        public static void ExportDefaultContent()
+        [MenuItem("Link Game/Migrer le contenu en assets (GameDatabase)", priority = 20)]
+        public static void ExportDefaultContent() => Migrate(askConfirmation: true);
+
+        public static void Migrate(bool askConfirmation)
         {
-            if (File.Exists(ResourcesDir + "/GameDatabase.asset") &&
+            var existing = AssetDatabase.LoadAssetAtPath<GameDatabase>(DatabasePath);
+            if (askConfirmation && existing != null && existing.heroes.Count > 0 &&
                 !EditorUtility.DisplayDialog("Base de données existante",
-                    "Assets/Resources/GameDatabase.asset existe déjà. Le remplacer par le contenu par défaut ?\n" +
-                    "(Les assets existants dans Assets/GameData du même nom seront écrasés.)", "Remplacer", "Annuler"))
+                    "La GameDatabase contient déjà des données. Les remplacer par le contenu par défaut ?\n" +
+                    "Les assets du même nom dans les dossiers de Resources seront écrasés.", "Remplacer", "Annuler"))
                 return;
 
             var db = DefaultContent.CreateDatabase();
-            Ensure(DataRoot); Ensure(ResourcesDir);
-            foreach (var sub in new[] { "Attacks", "Ultimates", "Heroes", "Enemies", "Maps", "Stages", "Dungeons" }) Ensure($"{DataRoot}/{sub}");
+            SpriteLibrary.ApplyTo(db); // sprites enregistrés directement dans les héros / ennemis
 
-            // Les attaques et ultimes sont référencés par les héros : on les collecte via les héros.
-            foreach (var h in db.heroes)
+            foreach (var dir in new[] { AttacksDir, UltimatesDir, HeroesDir, EnemiesDir, MapsDir, StagesDir, DialoguesDir, DungeonsDir, SummonsDir })
+                Ensure(dir);
+
+            var created = new HashSet<string>();
+            try
             {
-                foreach (var a in h.attacks)
-                    if (a != null && !AssetDatabase.Contains(a)) Create(a, $"{DataRoot}/Attacks/{a.name}.asset");
-                if (h.ultimate == null || AssetDatabase.Contains(h.ultimate)) continue;
-                foreach (var fx in h.ultimate.effects)
-                    if (fx != null && !AssetDatabase.Contains(fx)) Create(fx, $"{DataRoot}/Ultimates/{fx.name}.asset");
-                Create(h.ultimate, $"{DataRoot}/Ultimates/{h.ultimate.name}.asset");
-            }
-            foreach (var h in db.heroes) Create(h, $"{DataRoot}/Heroes/{h.name}.asset");
-            foreach (var e in db.enemies) Create(e, $"{DataRoot}/Enemies/{e.name}.asset");
-            foreach (var m in db.maps) Create(m, $"{DataRoot}/Maps/{m.name}.asset");
-            Ensure($"{DataRoot}/Dialogues");
-            foreach (var c in db.campaign)
-                foreach (var s in c.stages)
+                EditorUtility.DisplayProgressBar("Link Game", "Migration du contenu en assets…", 0.5f);
+                // Les attaques et ultimes d'abord (référencés par les héros). Une attaque partagée = un seul asset.
+                foreach (var h in db.heroes)
                 {
-                    foreach (var d in new[] { s.dialogueBefore, s.dialogueAfter })
-                        if (d != null && !AssetDatabase.Contains(d)) Create(d, $"{DataRoot}/Dialogues/{d.name}.asset");
-                    Create(s, $"{DataRoot}/Stages/{s.name}.asset");
+                    foreach (var a in h.attacks) Save(a, AttacksDir, created);
+                    if (h.ultimate == null) continue;
+                    foreach (var fx in h.ultimate.effects) Save(fx, UltimatesDir, created);
+                    Save(h.ultimate, UltimatesDir, created);
                 }
-            foreach (var d in db.dungeons) Create(d, $"{DataRoot}/Dungeons/{d.name}.asset");
-            Ensure($"{DataRoot}/Summons");
-            foreach (var b in db.banners) Create(b, $"{DataRoot}/Summons/{b.name}.asset");
-            Create(db, $"{ResourcesDir}/GameDatabase.asset");
+                foreach (var h in db.heroes) Save(h, HeroesDir, created);
+                foreach (var e in db.enemies) Save(e, EnemiesDir, created);
+                foreach (var m in db.maps) Save(m, MapsDir, created);
+                foreach (var c in db.campaign)
+                    foreach (var s in c.stages)
+                    {
+                        if (s == null) continue;
+                        Save(s.map, MapsDir, created);
+                        Save(s.dialogueBefore, DialoguesDir, created);
+                        Save(s.dialogueAfter, DialoguesDir, created);
+                        Save(s, StagesDir, created);
+                    }
+                foreach (var d in db.dungeons) Save(d, DungeonsDir, created);
+                foreach (var b in db.banners) Save(b, SummonsDir, created);
+            }
+            finally
+            {
+                EditorUtility.ClearProgressBar();
+            }
+
+            // GameDatabase : mise à jour en place si elle existe (garde son GUID), sinon création.
+            if (existing != null)
+            {
+                EditorUtility.CopySerialized(db, existing);
+                existing.name = "GameDatabase";
+                EditorUtility.SetDirty(existing);
+                Object.DestroyImmediate(db);
+                db = existing;
+            }
+            else
+            {
+                AssetDatabase.CreateAsset(db, DatabasePath);
+            }
 
             AssetDatabase.SaveAssets();
             AssetDatabase.Refresh();
             Selection.activeObject = db;
-            Debug.Log("[Link Game] Données par défaut générées dans Assets/GameData + Assets/Resources/GameDatabase.asset.");
+            Debug.Log($"[Link Game] Migration terminée : {created.Count} assets dans Assets/Resources (Heros, Attacks, Ultimates, Enemies, " +
+                      "Layouts, Campain_levels, Dialogues, Dungeons, Summons) + GameDatabase remplie.");
+        }
+
+        /// <summary>Enregistre un objet (s'il ne l'est pas déjà) dans <paramref name="folder"/>, sous son nom.</summary>
+        static void Save(Object obj, string folder, HashSet<string> created)
+        {
+            if (obj == null || AssetDatabase.Contains(obj)) return;
+            string path = $"{folder}/{SafeFileName(obj.name)}.asset";
+            // Deux objets du même nom dans cette migration : suffixe. Un ancien asset au même chemin : remplacé.
+            for (int i = 2; created.Contains(path); i++) path = $"{folder}/{SafeFileName(obj.name)}_{i}.asset";
+            if (AssetDatabase.LoadAssetAtPath<Object>(path) != null) AssetDatabase.DeleteAsset(path);
+            AssetDatabase.CreateAsset(obj, path);
+            created.Add(path);
+        }
+
+        static string SafeFileName(string name)
+        {
+            foreach (char c in Path.GetInvalidFileNameChars()) name = name.Replace(c, '_');
+            return string.IsNullOrWhiteSpace(name) ? "Asset" : name;
         }
 
         /// <summary>Nettoie les scripts manquants et ajoute un objet « Game » avec GameBootstrap à la scène ouverte.</summary>
@@ -110,13 +169,7 @@ namespace LinkGame.EditorTools
         [MenuItem("Link Game/Ouvrir le dossier de sauvegarde", priority = 41)]
         public static void OpenSaveFolder() => EditorUtility.RevealInFinder(Application.persistentDataPath);
 
-        static void Create(Object asset, string path)
-        {
-            if (AssetDatabase.LoadAssetAtPath<Object>(path) != null) AssetDatabase.DeleteAsset(path);
-            AssetDatabase.CreateAsset(asset, path);
-        }
-
-        static void Ensure(string folder)
+        public static void Ensure(string folder)
         {
             if (AssetDatabase.IsValidFolder(folder)) return;
             var parent = Path.GetDirectoryName(folder).Replace('\\', '/');

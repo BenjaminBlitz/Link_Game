@@ -39,10 +39,11 @@ namespace LinkGame
     }
 
     /// <summary>
-    /// Base de données centrale du jeu (un seul asset, chargé depuis Resources/GameDatabase).
-    /// Si l'asset n'existe pas, <see cref="DefaultContent"/> en construit une en mémoire :
-    /// le jeu fonctionne donc même sans assets. Menu « Link Game > Générer les données par défaut »
-    /// pour l'exporter en assets modifiables dans l'inspecteur.
+    /// Base de données centrale du jeu (Assets/Resources/GameDatabase.asset), seul asset chargé au lancement :
+    /// héros, attaques, ultimes, ennemis, cartes, niveaux, dialogues, donjons et invocations sont des assets
+    /// rangés dans les dossiers de Resources et chargés via les listes ci-dessous.
+    /// Pour ajouter un objet : créer l'asset (clic droit > Create > Link Game) puis l'ajouter à la bonne liste
+    /// (le Créateur de héros le fait tout seul pour les héros). Base absente ou vide : contenu par défaut en mémoire.
     /// </summary>
     [CreateAssetMenu(menuName = "Link Game/Base de données", fileName = "GameDatabase")]
     public class GameDatabase : ScriptableObject

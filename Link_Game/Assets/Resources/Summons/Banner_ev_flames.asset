@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3bad20db603b0264e90b6c4a280befae, type: 3}
+  m_Name: Banner_ev_flames
+  m_EditorClassIdentifier: LinkGame::LinkGame.SummonBanner
+  id: ev_flames
+  displayName: Festival des flammes
+  description: "\xC9v\xE8nement : Ignis, A\xEBlys et Mira sortent bien plus souvent. Tous les autres h\xE9ros restent obtenables."
+  kind: 1
+  theme: 0
+  elementOnly: 0
+  elements: 
+  rateUp:
+  - {fileID: 11400000, guid: a6ce5c180bdb7814d8bac7d9657482e8, type: 2}
+  - {fileID: 11400000, guid: b7acd6f9a34d1ee488eadd846062af20, type: 2}
+  - {fileID: 11400000, guid: 763a34dcc2cac91459e579b7d6e2487b, type: 2}
+  rateUpShare: 0.6
+  customRates: 0
+  commonRate: 60
+  rareRate: 28
+  epicRate: 10
+  legendaryRate: 2
+  gemSingle: 100
+  gemMulti: 1000
+  acceptsTickets: 0
+  acceptsMaterial: 1
+  material: 9
+  materialSingle: 1
+  materialMulti: 10
+  multiCount: 10
+  multiBonus: 1
+  pity: 60
+  multiGuaranteesRare: 1
+  startDate: 2026-11-20
+  endDate: 2026-12-31
