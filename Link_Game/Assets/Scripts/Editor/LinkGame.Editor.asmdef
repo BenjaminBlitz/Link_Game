@@ -1,0 +1,19 @@
+{
+    "name": "LinkGame.Editor",
+    "rootNamespace": "LinkGame.EditorTools",
+    "references": [
+        "LinkGame",
+        "Unity.2D.Sprite.Editor"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

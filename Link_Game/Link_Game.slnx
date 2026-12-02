@@ -1,0 +1,4 @@
+﻿<Solution>
+  <Project Path="LinkGame.csproj" />
+  <Project Path="LinkGame.Editor.csproj" />
+</Solution>

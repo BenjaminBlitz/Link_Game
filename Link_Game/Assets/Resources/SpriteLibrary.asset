@@ -1,0 +1,272 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 40e74dfc0c897784fad333666b32c20d, type: 3}
+  m_Name: SpriteLibrary
+  m_EditorClassIdentifier: LinkGame::LinkGame.SpriteLibrary
+  entries:
+  - key: hero/bran
+    sprite: {fileID: -6074084168054143539, guid: 442ad7904efa09241a6ff145f9858e48, type: 3}
+  - key: hero/garrick
+    sprite: {fileID: 4514955313422852990, guid: 65ca75f425fe2f743ba189f40a17eb34, type: 3}
+  - key: hero/kael
+    sprite: {fileID: -1231607225196006587, guid: 18d6243144c253144836ae638e78fd25, type: 3}
+  - key: hero/valkar
+    sprite: {fileID: 1709827850384487467, guid: 678b3daf514628746b1b1b73fe87e917, type: 3}
+  - key: hero/thora
+    sprite: {fileID: -6019220093057300294, guid: 09dd0fe557cbe38429831af5465122ff, type: 3}
+  - key: hero/ondine
+    sprite: {fileID: -1437708145588770496, guid: 30b3512cafc1b8f4896a270938ffc3f5, type: 3}
+  - key: hero/mira
+    sprite: {fileID: 6082339987025560736, guid: 65389ccb2bce1524cb8adae5ef6176b2, type: 3}
+  - key: hero/nyx
+    sprite: {fileID: 2790692521762504839, guid: 241a5a62e92d3574da8e4d955e3a813e, type: 3}
+  - key: hero/ignis
+    sprite: {fileID: 5856940971511914800, guid: 7812c027165769b4e9daa94cb4485211, type: 3}
+  - key: hero/sylve
+    sprite: {fileID: 5524089288207099101, guid: 998169d398aeff848a00eecb9220800e, type: 3}
+  - key: hero/fenn
+    sprite: {fileID: -5783001582124221322, guid: 074baa3364c0b2a4e95204b2022429a7, type: 3}
+  - key: hero/aelys
+    sprite: {fileID: 3669854566838081525, guid: 3fde003c49ce6ed4f8460bac694ab6f5, type: 3}
+  - key: hero/lumen
+    sprite: {fileID: 1720607421834417355, guid: 86007218f334ce64096797794e142ac3, type: 3}
+  - key: hero/iris
+    sprite: {fileID: -8961340263276377777, guid: d85ca62993d23d146a0b428fb5773dcc, type: 3}
+  - key: hero/seraphine
+    sprite: {fileID: -287452285884702453, guid: 12d9935135e54124d86e8be1555a2a48, type: 3}
+  - key: enemy/slime
+    sprite: {fileID: 3994331165353334821, guid: 1da925193b0d7ba4498f576117792f69, type: 3}
+  - key: enemy/bat
+    sprite: {fileID: -4802552679025309907, guid: 6a0f2f950c92fdb4380be6a08e172c47, type: 3}
+  - key: enemy/goblin
+    sprite: {fileID: 1604766787801046171, guid: ea59f443bd4126842868ce6ef64027d2, type: 3}
+  - key: enemy/specter
+    sprite: {fileID: 2763616464702334134, guid: 8e8853ffb73947c44b3cb9382bc14511, type: 3}
+  - key: enemy/undine
+    sprite: {fileID: -2152701856544850751, guid: d3ba3549b9b81364f8340ffb4482701d, type: 3}
+  - key: enemy/wisp
+    sprite: {fileID: -3972021017603909256, guid: 80feb98dba772e646b2eea5e05b94f57, type: 3}
+  - key: enemy/treant
+    sprite: {fileID: 3632291602944341220, guid: 871205a2793caca4e93bb7a58f8729cb, type: 3}
+  - key: enemy/sentinel
+    sprite: {fileID: 603246180932034874, guid: 6856ca97bf2e3a148a03c171f910a709, type: 3}
+  - key: enemy/golem
+    sprite: {fileID: 4691463985244195817, guid: c4c0baad98615644aa3ceee4f8459545, type: 3}
+  - key: enemy/lich
+    sprite: {fileID: -6421941853612695775, guid: c4c0baad98615644aa3ceee4f8459545, type: 3}
+  - key: enemy/drake
+    sprite: {fileID: 1921967166, guid: c4c0baad98615644aa3ceee4f8459545, type: 3}
+  - key: enemy/guardian
+    sprite: {fileID: -36342672759104399, guid: c4c0baad98615644aa3ceee4f8459545, type: 3}
+  - key: enemy/elder
+    sprite: {fileID: -7301997461509629948, guid: 7757cf6a9ecfae144ab5c4b4439b85e9, type: 3}
+  - key: pool/Warrior/Male
+    sprite: {fileID: -6074084168054143539, guid: 442ad7904efa09241a6ff145f9858e48, type: 3}
+  - key: pool/Warrior/Male
+    sprite: {fileID: 7697524279929111054, guid: 31a65a3e21eaeaa4b967734b9436c2ff, type: 3}
+  - key: pool/Warrior/Male
+    sprite: {fileID: -5219421110841206447, guid: ccd91d0144557fa45af856bbf667be4b, type: 3}
+  - key: pool/Warrior/Male
+    sprite: {fileID: 9168636144354626164, guid: 1eb0787767ec54e489f99cd07b660540, type: 3}
+  - key: pool/Warrior/Male
+    sprite: {fileID: -477698868052327305, guid: 44d268d09e7fc644996d575bdca164cd, type: 3}
+  - key: pool/Warrior/Male
+    sprite: {fileID: 11346500720855330, guid: 4ca3b071de870f2419789bfe1202fdbd, type: 3}
+  - key: pool/Warrior/Male
+    sprite: {fileID: 5667434862302970704, guid: 3a0894091c4f5ff4290a18020e866560, type: 3}
+  - key: pool/Warrior/Male
+    sprite: {fileID: -1231607225196006587, guid: 18d6243144c253144836ae638e78fd25, type: 3}
+  - key: pool/Warrior/Male
+    sprite: {fileID: 4514955313422852990, guid: 65ca75f425fe2f743ba189f40a17eb34, type: 3}
+  - key: pool/Warrior/Male
+    sprite: {fileID: 9159060364662999719, guid: 1c421daf6a9172b42a373ccf737c2089, type: 3}
+  - key: pool/Warrior/Male
+    sprite: {fileID: -5493780798445073470, guid: 4f4ad79cb8e190f4dbd4c6aae71e671e, type: 3}
+  - key: pool/Warrior/Male
+    sprite: {fileID: -7901024096064933472, guid: 4c50f22a59e273d42b706286e2ff01ff, type: 3}
+  - key: pool/Warrior/Male
+    sprite: {fileID: -9165062738967740417, guid: 01bb6ba163a15784e9b6594683eca69e, type: 3}
+  - key: pool/Warrior/Male
+    sprite: {fileID: 1709827850384487467, guid: 678b3daf514628746b1b1b73fe87e917, type: 3}
+  - key: pool/Warrior/Male
+    sprite: {fileID: -2802993748189136535, guid: 7f732934802e8164baf0f9694a057168, type: 3}
+  - key: pool/Warrior/Male
+    sprite: {fileID: -861382525342676569, guid: ee7e15d664204db41938388a50f74ab3, type: 3}
+  - key: pool/Warrior/Female
+    sprite: {fileID: -1801323016989662738, guid: 59b17ad01de89be4fa389395b635f4ad, type: 3}
+  - key: pool/Warrior/Female
+    sprite: {fileID: 5806626964108953334, guid: 882e0359edae64f41803b03214c6f70d, type: 3}
+  - key: pool/Warrior/Female
+    sprite: {fileID: 6422443437688882732, guid: 85417cc5338cdbd46915217604c3b7ad, type: 3}
+  - key: pool/Warrior/Female
+    sprite: {fileID: -2731202253308618680, guid: ab82f76123be83747a9102332f914697, type: 3}
+  - key: pool/Warrior/Female
+    sprite: {fileID: 9060422121159531784, guid: 598c464b34cb14a44b1e199d42f0d92a, type: 3}
+  - key: pool/Warrior/Female
+    sprite: {fileID: -6019220093057300294, guid: 09dd0fe557cbe38429831af5465122ff, type: 3}
+  - key: pool/Warrior/Female
+    sprite: {fileID: -679014184400024865, guid: ac118ae1728c3ae41b500bec843b0262, type: 3}
+  - key: pool/Warrior/Female
+    sprite: {fileID: -6570308373372318340, guid: 94377f3ac688cf54ca869438ac5f4a94, type: 3}
+  - key: pool/Warrior/Female
+    sprite: {fileID: 6457046060896428903, guid: 36ee8c006e0612448a2f729225739644, type: 3}
+  - key: pool/Mage/Male
+    sprite: {fileID: 5654291048116975724, guid: 8d256bf70aead8d4c8672540aa35242a, type: 3}
+  - key: pool/Mage/Male
+    sprite: {fileID: 831817096130498099, guid: ca515af2170bde048bcc2422e9055253, type: 3}
+  - key: pool/Mage/Male
+    sprite: {fileID: 9172750793077499496, guid: 9438864c4b9cc394a9c3eac42d37dc06, type: 3}
+  - key: pool/Mage/Male
+    sprite: {fileID: -7188920883797895848, guid: b4ea2bafd2d492b4cbb05fac4da925be, type: 3}
+  - key: pool/Mage/Male
+    sprite: {fileID: 5856940971511914800, guid: 7812c027165769b4e9daa94cb4485211, type: 3}
+  - key: pool/Mage/Male
+    sprite: {fileID: 7960755459605144389, guid: 67e511b0725cd5547aa6832a61a4bf8f, type: 3}
+  - key: pool/Mage/Male
+    sprite: {fileID: -1724809586419009380, guid: 0259442e01ab4554898dade53ff527f4, type: 3}
+  - key: pool/Mage/Male
+    sprite: {fileID: -623580559111867654, guid: c11f75866bdea124d865d97f5e3477e0, type: 3}
+  - key: pool/Mage/Female
+    sprite: {fileID: 6082339987025560736, guid: 65389ccb2bce1524cb8adae5ef6176b2, type: 3}
+  - key: pool/Mage/Female
+    sprite: {fileID: 5227425546875013640, guid: 4a17081158ac6db4da3c20045097cc3f, type: 3}
+  - key: pool/Mage/Female
+    sprite: {fileID: 7581632107427382671, guid: d402911539bdc1744aca01f6f85890a6, type: 3}
+  - key: pool/Mage/Female
+    sprite: {fileID: -8861200460087971993, guid: 3777c63d32af0d5428a8084cdcd26da5, type: 3}
+  - key: pool/Mage/Female
+    sprite: {fileID: 2790692521762504839, guid: 241a5a62e92d3574da8e4d955e3a813e, type: 3}
+  - key: pool/Mage/Female
+    sprite: {fileID: -6870286721701075939, guid: 40cf916e4d081d44e8dfcc139d684d0f, type: 3}
+  - key: pool/Mage/Female
+    sprite: {fileID: 4981203659324124962, guid: 94303060c5815424a84b09aeb112c49f, type: 3}
+  - key: pool/Mage/Female
+    sprite: {fileID: -7482505912076439593, guid: a7e6199ad28fd99438c953e1caa18237, type: 3}
+  - key: pool/Mage/Female
+    sprite: {fileID: -1437708145588770496, guid: 30b3512cafc1b8f4896a270938ffc3f5, type: 3}
+  - key: pool/Mage/Female
+    sprite: {fileID: 5136627020536957984, guid: e090ab73fc501c74896e7dc83ca7e9c3, type: 3}
+  - key: pool/Mage/Female
+    sprite: {fileID: -3616119155993567288, guid: d42e52d5bb8c39f468f32de2c2d1bfc1, type: 3}
+  - key: pool/Mage/Female
+    sprite: {fileID: -466970030839568183, guid: bd36c5ff0a71a8d47a7a1e28a855c5f4, type: 3}
+  - key: pool/Mage/Female
+    sprite: {fileID: -8206301202701137553, guid: 3e4aaf7a435bf814cbf79916f83819f2, type: 3}
+  - key: pool/Mage/Female
+    sprite: {fileID: -2942281106795243532, guid: 6dff23acf6968584295ee2b5969e23e1, type: 3}
+  - key: pool/Mage/Female
+    sprite: {fileID: 1681546380992598408, guid: 0b5c3c26670d2f64b8f488d5f0eda971, type: 3}
+  - key: pool/Mage/Female
+    sprite: {fileID: 9049564426397295482, guid: f1643a4867c754345b5044bbe6e93685, type: 3}
+  - key: pool/Mage/Female
+    sprite: {fileID: 1711081198737965844, guid: 191cd1ecea3cc294681a8a029bd42a4f, type: 3}
+  - key: pool/Archer/Male
+    sprite: {fileID: -5516128406240033009, guid: d5b9431278bd85743b9b6eb46f2a142c, type: 3}
+  - key: pool/Archer/Male
+    sprite: {fileID: -6854333925796238243, guid: d9c2925a47747d746a647361423efa99, type: 3}
+  - key: pool/Archer/Male
+    sprite: {fileID: 79296818060049448, guid: dce44d5cc4cd37e459ad86ac69a00b57, type: 3}
+  - key: pool/Archer/Male
+    sprite: {fileID: -191762917502680257, guid: 68bb9571bf820e348aa9b50410a408b2, type: 3}
+  - key: pool/Archer/Male
+    sprite: {fileID: -5783001582124221322, guid: 074baa3364c0b2a4e95204b2022429a7, type: 3}
+  - key: pool/Archer/Male
+    sprite: {fileID: 1932002794902165299, guid: 804daa5997601d64697ead7aea0d0b23, type: 3}
+  - key: pool/Archer/Male
+    sprite: {fileID: 2383782235913595010, guid: be6c8750ab8018841ad4e24592d995d1, type: 3}
+  - key: pool/Archer/Male
+    sprite: {fileID: 4405502185339475223, guid: d7d74bd12e3197e45a03050a67ed106f, type: 3}
+  - key: pool/Archer/Male
+    sprite: {fileID: 7238017277656955551, guid: 4df350be994533e4fa53e40a39b6479c, type: 3}
+  - key: pool/Archer/Male
+    sprite: {fileID: -8421231220077389961, guid: 1170115db37759649b5ba2f3d55e063e, type: 3}
+  - key: pool/Archer/Male
+    sprite: {fileID: -1932432715624308648, guid: 3b40010181e1f9d47be80031998ffe96, type: 3}
+  - key: pool/Archer/Male
+    sprite: {fileID: -4922642641882723256, guid: f4a55d80f5032da44a988964f63890a8, type: 3}
+  - key: pool/Archer/Male
+    sprite: {fileID: -8700893360882203359, guid: 53902016b65a5f74495beb8933017053, type: 3}
+  - key: pool/Archer/Female
+    sprite: {fileID: 5524089288207099101, guid: 998169d398aeff848a00eecb9220800e, type: 3}
+  - key: pool/Archer/Female
+    sprite: {fileID: -2294401735101565313, guid: 6207ed7e508755940adeb268e36e2173, type: 3}
+  - key: pool/Archer/Female
+    sprite: {fileID: -1672110168973015349, guid: ba57fbd47fc09b540b319e384f1c56e2, type: 3}
+  - key: pool/Archer/Female
+    sprite: {fileID: 5436347225692888645, guid: a28c0d028fd766741a522f3fb7000190, type: 3}
+  - key: pool/Archer/Female
+    sprite: {fileID: 7960211309794975300, guid: 5179eae611b233a44a5981450a1e49e7, type: 3}
+  - key: pool/Archer/Female
+    sprite: {fileID: -6885986137146855456, guid: 56744f6f940d7b24cbb8e41f4bd9da37, type: 3}
+  - key: pool/Archer/Female
+    sprite: {fileID: -5453505643230453339, guid: 180520bbe5377a541bc04a977c9ad9cd, type: 3}
+  - key: pool/Archer/Female
+    sprite: {fileID: -2664768042221276226, guid: 3285df16e929b4540b5df87058698177, type: 3}
+  - key: pool/Archer/Female
+    sprite: {fileID: -1557291491908409136, guid: 506925c601ca78042828ff765e449753, type: 3}
+  - key: pool/Archer/Female
+    sprite: {fileID: 3669854566838081525, guid: 3fde003c49ce6ed4f8460bac694ab6f5, type: 3}
+  - key: pool/Archer/Female
+    sprite: {fileID: 4487592194056924686, guid: 83776277e150db3468cf4c4e4529d498, type: 3}
+  - key: pool/Archer/Female
+    sprite: {fileID: -8248166208942256705, guid: b4f0d41ddd685474d83eb39c20856e7b, type: 3}
+  - key: pool/Healer/Male
+    sprite: {fileID: 3481391017729514597, guid: 5b55ea65d05f8434e92ddcbddff6a6cd, type: 3}
+  - key: pool/Healer/Male
+    sprite: {fileID: 1720607421834417355, guid: 86007218f334ce64096797794e142ac3, type: 3}
+  - key: pool/Healer/Male
+    sprite: {fileID: -7512372882969833842, guid: 65ec56f3b3eeb354c80468fe09041027, type: 3}
+  - key: pool/Healer/Male
+    sprite: {fileID: 8470194917921771630, guid: dea7f9b983b26b9458d3ceda7415a4fc, type: 3}
+  - key: pool/Healer/Male
+    sprite: {fileID: -6359033369275932722, guid: 56dfdfb2355e58f4ebe202bc514cfe0c, type: 3}
+  - key: pool/Healer/Male
+    sprite: {fileID: -9066304238562945201, guid: b8504aad544b6b74f83984f5312dfe66, type: 3}
+  - key: pool/Healer/Male
+    sprite: {fileID: -4603294049926458159, guid: 087208ab1f6e6a34aa1e7b9be9fbd7ef, type: 3}
+  - key: pool/Healer/Male
+    sprite: {fileID: 5887659765851980989, guid: 69f3c0cf2dbb0414db48275c3f8a55f3, type: 3}
+  - key: pool/Healer/Male
+    sprite: {fileID: -471275673474718184, guid: fb623c75942c90f49aeb59c8afb2c116, type: 3}
+  - key: pool/Healer/Male
+    sprite: {fileID: 8543689100082493764, guid: 98e3e8b133cc1a04ab796ef2892f72ad, type: 3}
+  - key: pool/Healer/Male
+    sprite: {fileID: -6626713376004194206, guid: f30b5c79b593d8441b93b4a17a294a0d, type: 3}
+  - key: pool/Healer/Male
+    sprite: {fileID: 6440008667466927107, guid: b01578a76437b2f499c3a23457c9cffd, type: 3}
+  - key: pool/Healer/Female
+    sprite: {fileID: -8961340263276377777, guid: d85ca62993d23d146a0b428fb5773dcc, type: 3}
+  - key: pool/Healer/Female
+    sprite: {fileID: -3824338812856331106, guid: a42ff74f73e16d4438ff921cb44d52a0, type: 3}
+  - key: pool/Healer/Female
+    sprite: {fileID: -3818434180563328894, guid: 9122c2c579fe6a346a330efd98d4b4f0, type: 3}
+  - key: pool/Healer/Female
+    sprite: {fileID: 6896448415272781806, guid: 124aec05061b80240afa696ac37c34d2, type: 3}
+  - key: pool/Healer/Female
+    sprite: {fileID: 8944948665694038988, guid: fc11cb1539beb394aa225f9309404616, type: 3}
+  - key: pool/Healer/Female
+    sprite: {fileID: 4547909965890167600, guid: 273eb0dfef646be40b3faf0acc10cb3d, type: 3}
+  - key: pool/Healer/Female
+    sprite: {fileID: -8701242163058517692, guid: 3fdf57e09e73ed34380c7d1220e39236, type: 3}
+  - key: pool/Healer/Female
+    sprite: {fileID: -7883337282224315168, guid: 7e91aa44f5eb8a34daab72a184a40c79, type: 3}
+  - key: pool/Healer/Female
+    sprite: {fileID: -8422103525805050762, guid: 6d8634744d7e8294da6edc0b77aac265, type: 3}
+  - key: pool/Healer/Female
+    sprite: {fileID: 5721179029974606548, guid: 022622681dc456943931fa369c212bc6, type: 3}
+  - key: pool/Healer/Female
+    sprite: {fileID: 35475768274838702, guid: 84b4ada36e3f20d489ff0cfccd0ffafc, type: 3}
+  - key: pool/Healer/Female
+    sprite: {fileID: 3999775901186398797, guid: 4410bf48808131c499d8f9a7f10e303d, type: 3}
+  - key: pool/Healer/Female
+    sprite: {fileID: -287452285884702453, guid: 12d9935135e54124d86e8be1555a2a48, type: 3}
+  version: 2
